@@ -96,7 +96,7 @@
 		<configuration-uri>$(SERVER)/$(COMMON)/config/tripbits/tripbits.json</configuration-uri>
 		<!-- widget in the top right corner of the screen; disabled in Jupiter -->
 		<floating-widget>
-			<enable>false</enable>
+			<enable>true</enable>
 		</floating-widget>
 		<!-- "dynamic" means server alias is internal; for planes we need a static link to tripbits.com -->
 		<!-- <share-link>
