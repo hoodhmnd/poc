@@ -33,10 +33,8 @@
   </input-handler>
   <navigator class-type="RealPACNavigator">
     <gps-sources>
-      <!-- no multicast for webapp -->
-      <source class-type="CloudHttpGpsSource">
-        <url>https://datahub.flightpath3d.com/flightapi</url>
-        <token>1QzinOJfhjgWI9Mx6tTtD9lgc2u2dUscRQtbdzQRKwTo90mp52AXDDtx738pfVNdB5xBl60zHHh588BVeaOUy6tHTohmROGqn8eh7597CZuAn58o80emtKCoZuBDJ6b8</token>
+      <source class-type="HttpGpsSource">
+        <url>https://hoodhmnd.github.io/poc/fp3d/gps.json</url>
       </source>
     </gps-sources>
     <airport-info-url>https://flightpath3d.united.com/$(DYNAMIC)/public/index.php?lang=$(LANG)&amp;_url=/flightinfo/getAirportInfo</airport-info-url>
