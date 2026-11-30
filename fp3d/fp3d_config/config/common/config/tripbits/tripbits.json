@@ -1,7 +1,7 @@
 {
 	"": "COMMENT - for local TripBits DB use '$(SERVER)/fp3d_fcgi/tripbits'",
 	"": "COMMENT - for external TripBits DB use 'https://www.tripbits.com/fp3d_fcgi/tripbits'",
-	"serviceBaseURI": "$(SERVER)/fp3d_fcgi/tripbits",
+	"serviceBaseURI": "https://flightpath3d.united.com/fp3d_fcgi/tripbits",
 
 	"": "COMMENT - for local DB use '$(SERVER)/'",
 	"": "COMMENT - for external DB leave empty",
