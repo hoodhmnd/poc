@@ -1,0 +1,44 @@
+{
+	"themes": [
+		{
+			"template": "",
+			"name": "ual-cloud",
+			"tb-template": "tb-ual",
+			"fontsUrl": "/fp3d-fonts/fonts.css",
+			"colors": {
+				"--loader-bg": "#0c0c29",
+				"--main-bg": "linear-gradient(180deg, #080849, #050537)",
+				"--main-fill": "#323754",
+				"--main-text-color": "",
+				"--menu-button-fill": "#ffffff",
+				"--plane-icon-fill": "#e7e7e7",
+				"--secondary-fill": "#93b7f829",
+				"--secondary-text-color": "",
+				"--tb-bage-bg": "#0000008c",
+				"--tb-bage-pin-bg": "#93b7f8",
+				"--tb-banner-bg": "#276ef1",
+				"--tb-button-bg": "#276ef1",
+				"--third-fill": "#E7E7E7",
+				"--tt-bg": "#0c0c29",
+				"--widget-bg": "#0c0c29",
+				"--tb-border-selected": "#051464",
+				"--tb-border": "#276EF1",
+				"--tb-panel-bg": "#0c0c29"
+			},
+			"ui": {
+				"bottomBar": {
+					"elements": {
+						"menuButton": {
+							"type": "icon"
+						},
+						"pinnedIcons": [
+							"TotalRoute",
+							"PlaneCentric",
+							"tripbits"
+						]
+					}
+				}
+			}
+		}	
+	]
+}
