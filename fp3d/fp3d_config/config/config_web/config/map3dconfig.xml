@@ -39,10 +39,10 @@
         <token>1QzinOJfhjgWI9Mx6tTtD9lgc2u2dUscRQtbdzQRKwTo90mp52AXDDtx738pfVNdB5xBl60zHHh588BVeaOUy6tHTohmROGqn8eh7597CZuAn58o80emtKCoZuBDJ6b8</token>
       </source>
     </gps-sources>
-    <airport-info-url>$(SERVER)/$(DYNAMIC)/public/index.php?lang=$(LANG)&amp;_url=/flightinfo/getAirportInfo</airport-info-url>
-    <history-url>$(SERVER)/fp3d_logs/flight-history.log</history-url>
+    <airport-info-url>https://flightpath3d.united.com/$(DYNAMIC)/public/index.php?lang=$(LANG)&amp;_url=/flightinfo/getAirportInfo</airport-info-url>
+    <history-url>https://flightpath3d.united.com/fp3d_logs/flight-history.log</history-url>
     <reqInterval>2</reqInterval>
-    <flightPhaseList class-type="FlightPhaseList" included-from="$(SERVER)/$(COMMON)/config/flight_phases_web.xml">
+    <flightPhaseList class-type="FlightPhaseList" included-from="https://flightpath3d.united.com/$(COMMON)/config/flight_phases_web.xml">
       <flightPhases>
         <phase class-type="FlightPhase">
           <name>Invalid</name>
@@ -87,10 +87,10 @@
           </limitations>
           <extras>
             <script>
-              <source>$(SERVER)/$(COMMON)/config/actions/autoplay_web/invalid.xml</source>
+              <source>https://flightpath3d.united.com/$(COMMON)/config/actions/autoplay_web/invalid.xml</source>
             </script>
             <mini-map-script>
-              <source>$(SERVER)/$(COMMON)/config/actions/autoplay_web/invalid.xml</source>
+              <source>https://flightpath3d.united.com/$(COMMON)/config/actions/autoplay_web/invalid.xml</source>
             </mini-map-script>
           </extras>
         </phase>
@@ -137,10 +137,10 @@
           </limitations>
           <extras>
             <script>
-              <source>$(SERVER)/$(COMMON)/config/actions/autoplay_web/ascending-descending.xml</source>
+              <source>https://flightpath3d.united.com/$(COMMON)/config/actions/autoplay_web/ascending-descending.xml</source>
             </script>
             <mini-map-script>
-              <source>$(SERVER)/$(COMMON)/config/actions/autoplay_web/mini-map.xml</source>
+              <source>https://flightpath3d.united.com/$(COMMON)/config/actions/autoplay_web/mini-map.xml</source>
             </mini-map-script>
           </extras>
         </phase>
@@ -187,19 +187,19 @@
           </limitations>
           <extras>
             <script>
-              <source>$(SERVER)/$(COMMON)/config/actions/autoplay_web/cruise.xml</source>
+              <source>https://flightpath3d.united.com/$(COMMON)/config/actions/autoplay_web/cruise.xml</source>
             </script>
             <mini-map-script>
-              <source>$(SERVER)/$(COMMON)/config/actions/autoplay_web/mini-map.xml</source>
+              <source>https://flightpath3d.united.com/$(COMMON)/config/actions/autoplay_web/mini-map.xml</source>
             </mini-map-script>
           </extras>
         </phase>
       </flightPhases>
     </flightPhaseList>
-    <fields-resolver class-type="PortalFieldsResolver" config-file="$(SERVER)/$(COMMON)/config/units/units_$(LANG).xml"/>
+    <fields-resolver class-type="PortalFieldsResolver" config-file="https://flightpath3d.united.com/$(COMMON)/config/units/units_$(LANG).xml"/>
   </navigator>
   <!-- sun navigator not used by web client -->
-  <scene-controller class-type="BasicSceneController" included-from="$(SERVER)/$(COMMON)/config/basic_scene_controller_web.xml">
+  <scene-controller class-type="BasicSceneController" included-from="https://flightpath3d.united.com/$(COMMON)/config/basic_scene_controller_web.xml">
     <views>
       <view class-type="TotalRouteView">
         <!-- over something significant -->
@@ -237,7 +237,7 @@
   <model class-type="BasicModel">
     <globe class-type="Earth">
       <!-- no elevations available in webapp -->
-      <tessellator class-type="TiledTessellator" included-from="$(SERVER)/$(COMMON)/config/tiled_tessellator_512_web.xml">
+      <tessellator class-type="TiledTessellator" included-from="https://flightpath3d.united.com/$(COMMON)/config/tiled_tessellator_512_web.xml">
         <detailHint>-0.1</detailHint>
         <sin-pow>1.0</sin-pow>
         <ElevationMin>-2000</ElevationMin>
@@ -309,10 +309,10 @@
     </globe>
     <layers class-type="LayerList">
       <!-- no night view available in webapp -->
-      <layer class-type="SkyBoxLayer" included-from="$(SERVER)/$(COMMON)/config/skybox_layer_web.xml">
+      <layer class-type="SkyBoxLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/skybox_layer_web.xml">
         <name>SkyBox</name>
         <retriever class-type="FilesRetriever">
-          <url>$(SERVER)/$(COMMON)/download/globe/skybox_web/</url>
+          <url>https://flightpath3d.united.com/$(COMMON)/download/globe/skybox_web/</url>
           <root-dir>$(CACHE)/data/globe/skybox_web/</root-dir>
         </retriever>
         <xpos>sky_pos_x.jpg</xpos>
@@ -324,10 +324,10 @@
         <scale>0.4e8</scale>
         <clip-far>20e9</clip-far>
       </layer>
-      <layer class-type="OneImageLayer" included-from="$(SERVER)/$(COMMON)/config/one_image_map_web.xml">
+      <layer class-type="OneImageLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/one_image_map_web.xml">
         <name>Full Map</name>
         <retriever class-type="FilesRetriever">
-          <url>$(SERVER)/$(COMMON)/download/globe/</url>
+          <url>https://flightpath3d.united.com/$(COMMON)/download/globe/</url>
           <root-dir>$(CACHE)/data/globe/</root-dir>
         </retriever>
         <image-file>planet_observer_v2018_2048x1024.jpg</image-file>
@@ -335,7 +335,7 @@
         <tileWidth>14</tileWidth>
       </layer>
       <!-- no blending with satellite map patches -->
-      <layer class-type="SimpleTiledImageLayer" included-from="$(SERVER)/$(COMMON)/config/day_map_512_jpg_web.xml">
+      <layer class-type="SimpleTiledImageLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/day_map_512_jpg_web.xml">
         <name>WMS Layer</name>
         <max-elevation>1.5e7</max-elevation>
         <retriever get-only="true"/>
@@ -347,8 +347,8 @@
         <!-- first level of osm maps -->
         <blend-level>9</blend-level>
         <blend-percent>50</blend-percent>
-        <levelset-list class-type="LevelSetList" included-from="$(SERVER)/$(COMMON)/config/levelset_list_512_jpg.xml">
-          <levelset class-type="WMSLevelSet" included-from="$(SERVER)/$(COMMON)/config/earth/planet2018_q90_512_36d_lvl_0-4_jpg_direct.xml">
+        <levelset-list class-type="LevelSetList" included-from="https://flightpath3d.united.com/$(COMMON)/config/levelset_list_512_jpg.xml">
+          <levelset class-type="WMSLevelSet" included-from="https://flightpath3d.united.com/$(COMMON)/config/earth/planet2018_q90_512_36d_lvl_0-4_jpg_direct.xml">
             <tile-resource-info class-type="XYZTileResourceInfo">
               <uri-template>https://fp3d-maps.sfo3.cdn.digitaloceanspaces.com/satellite_512/$(DATASET_NAME)/$(Z)/$(Y)/$(Y)_$(X).jpg</uri-template>
               <datasetName>planet2018_q90_512_36d_lvl_0-4_jpg</datasetName>
@@ -371,7 +371,7 @@
               <dataCacheName>planet2018_q90_512_36d_lvl_0-4_jpg</dataCacheName>
             </level-set>
           </levelset>
-          <levelset class-type="WMSLevelSet" included-from="$(SERVER)/$(COMMON)/config/earth/planet2018_q90_512_36d_lvl_5_jpg_direct.xml">
+          <levelset class-type="WMSLevelSet" included-from="https://flightpath3d.united.com/$(COMMON)/config/earth/planet2018_q90_512_36d_lvl_5_jpg_direct.xml">
             <tile-resource-info class-type="XYZTileResourceInfo">
               <uri-template>https://fp3d-maps.sfo3.cdn.digitaloceanspaces.com/satellite_512/$(DATASET_NAME)/$(Z)/$(Y)/$(Y)_$(X).jpg</uri-template>
               <datasetName>planet2018_q90_512_36d_lvl_5_jpg</datasetName>
@@ -394,7 +394,7 @@
               <dataCacheName>planet2018_q90_512_36d_lvl_5_jpg</dataCacheName>
             </level-set>
           </levelset>
-          <levelset class-type="WMSLevelSet" included-from="$(SERVER)/$(COMMON)/config/earth/planet2018_q90_512_36d_lvl_6_jpg_direct.xml">
+          <levelset class-type="WMSLevelSet" included-from="https://flightpath3d.united.com/$(COMMON)/config/earth/planet2018_q90_512_36d_lvl_6_jpg_direct.xml">
             <tile-resource-info class-type="XYZTileResourceInfo">
               <uri-template>https://fp3d-maps.sfo3.cdn.digitaloceanspaces.com/satellite_512/$(DATASET_NAME)/$(Z)/$(Y)/$(Y)_$(X).jpg</uri-template>
               <datasetName>planet2018_q90_512_36d_lvl_6_jpg</datasetName>
@@ -417,7 +417,7 @@
               <dataCacheName>planet2018_q90_512_36d_lvl_6_jpg</dataCacheName>
             </level-set>
           </levelset>
-          <levelset class-type="WMSLevelSet" included-from="$(SERVER)/$(COMMON)/config/earth/planet2018_q90_512_36d_lvl_7_jpg_direct.xml">
+          <levelset class-type="WMSLevelSet" included-from="https://flightpath3d.united.com/$(COMMON)/config/earth/planet2018_q90_512_36d_lvl_7_jpg_direct.xml">
             <tile-resource-info class-type="XYZTileResourceInfo">
               <uri-template>https://fp3d-maps.sfo3.cdn.digitaloceanspaces.com/satellite_512/$(DATASET_NAME)/$(Z)/$(Y)/$(Y)_$(X).jpg</uri-template>
               <datasetName>planet2018_q90_512_36d_lvl_7_jpg</datasetName>
@@ -440,7 +440,7 @@
               <dataCacheName>planet2018_q90_512_36d_lvl_7_jpg</dataCacheName>
             </level-set>
           </levelset>
-          <levelset class-type="WMSLevelSet" included-from="$(SERVER)/$(COMMON)/config/earth/planet2018_q90_512_36d_lvl_8_jpg_direct.xml">
+          <levelset class-type="WMSLevelSet" included-from="https://flightpath3d.united.com/$(COMMON)/config/earth/planet2018_q90_512_36d_lvl_8_jpg_direct.xml">
             <tile-resource-info class-type="XYZTileResourceInfo">
               <uri-template>https://fp3d-maps.sfo3.cdn.digitaloceanspaces.com/satellite_512/$(DATASET_NAME)/$(Z)/$(Y)/$(Y)_$(X).jpg</uri-template>
               <datasetName>planet2018_q90_512_36d_lvl_8_jpg</datasetName>
@@ -468,8 +468,8 @@
       <layer class-type="MapTilerImageLayer">
         <name>MapTiler Layer</name>
         <access-token>RuzKyEsWaL0z8i2xi7bG</access-token>
-        <levelset-list class-type="LevelSetList" included-from="$(SERVER)/$(COMMON)/config/levelset_list_map_tiler.xml">
-          <levelset class-type="MapTilerLevelSet" included-from="$(SERVER)/$(COMMON)/config/earth/maptiler_lvl_9_13.xml">
+        <levelset-list class-type="LevelSetList" included-from="https://flightpath3d.united.com/$(COMMON)/config/levelset_list_map_tiler.xml">
+          <levelset class-type="MapTilerLevelSet" included-from="https://flightpath3d.united.com/$(COMMON)/config/earth/maptiler_lvl_9_13.xml">
             <serviceURL>https://api.maptiler.com/maps</serviceURL>
             <style>20e54bb0-889e-4470-bb16-bb77a394b9c4</style>
             <!-- Optional parameter. When enabled, requests for x2 quality of the tiles -->
@@ -496,7 +496,7 @@
         </levelset-list>
       </layer>
       <!-- Borders -->
-      <layer class-type="BordersLayer" included-from="$(SERVER)/$(COMMON)/config/borders_web/borders_countries.xml">
+      <layer class-type="BordersLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/borders_web/borders_countries.xml">
         <name>Country borders</name>
         <elevation>100</elevation>
         <width>2</width>
@@ -505,7 +505,7 @@
         <!-- 1e6 for placenames with countries, 2e6 is standard -->
         <min-elevation>2e6</min-elevation>
         <retriever class-type="FilesRetriever">
-          <url>$(SERVER)/$(COMMON)/download/borders_3d/</url>
+          <url>https://flightpath3d.united.com/$(COMMON)/download/borders_3d/</url>
           <root-dir>$(CACHE)/data/borders_3d/</root-dir>
         </retriever>
         <style>
@@ -522,7 +522,7 @@
           <min-elevation>2e6</min-elevation>
         </style>
       </layer>
-      <layer class-type="BordersLayer" included-from="$(SERVER)/$(COMMON)/config/borders_web/borders_countries_disputed_custom.xml">
+      <layer class-type="BordersLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/borders_web/borders_countries_disputed_custom.xml">
         <name>Country borders disputed</name>
         <elevation>100</elevation>
         <!-- <width>2</width>
@@ -532,7 +532,7 @@
         <!-- 1e6 for placenames with countries, 2e6 is standard -->
         <min-elevation>2e6</min-elevation>
         <retriever class-type="FilesRetriever">
-          <url>$(SERVER)/$(COMMON)/download/borders_3d/</url>
+          <url>https://flightpath3d.united.com/$(COMMON)/download/borders_3d/</url>
           <root-dir>$(CACHE)/data/borders_3d/</root-dir>
         </retriever>
         <!-- google shows as dashed line -->
@@ -565,7 +565,7 @@
         <!-- UAL asked to hide -->
         <!-- Western Saharan Morroko Border, Indian Combo Border, India China(India) Border, India China(China) Border, Crimean Border, -->
       </layer>
-      <layer class-type="BordersLayer" included-from="$(SERVER)/$(COMMON)/config/borders_web/borders_adm1_brazil.xml">
+      <layer class-type="BordersLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/borders_web/borders_adm1_brazil.xml">
         <name>Brazil ADM1 borders</name>
         <elevation>100</elevation>
         <width>2</width>
@@ -574,11 +574,11 @@
         <!-- 1e6 for placenames with countries, 2e6 is standard -->
         <min-elevation>2e6</min-elevation>
         <retriever class-type="FilesRetriever">
-          <url>$(SERVER)/$(COMMON)/download/borders_3d/</url>
+          <url>https://flightpath3d.united.com/$(COMMON)/download/borders_3d/</url>
           <root-dir>$(CACHE)/data/borders_3d/</root-dir>
         </retriever>
       </layer>
-      <layer class-type="BordersLayer" included-from="$(SERVER)/$(COMMON)/config/borders_web/borders_adm1_canada.xml">
+      <layer class-type="BordersLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/borders_web/borders_adm1_canada.xml">
         <name>Canada ADM1 borders</name>
         <elevation>100</elevation>
         <width>2</width>
@@ -587,11 +587,11 @@
         <!-- 1e6 for placenames with countries, 2e6 is standard -->
         <min-elevation>2e6</min-elevation>
         <retriever class-type="FilesRetriever">
-          <url>$(SERVER)/$(COMMON)/download/borders_3d/</url>
+          <url>https://flightpath3d.united.com/$(COMMON)/download/borders_3d/</url>
           <root-dir>$(CACHE)/data/borders_3d/</root-dir>
         </retriever>
       </layer>
-      <layer class-type="BordersLayer" included-from="$(SERVER)/$(COMMON)/config/borders_web/borders_adm1_usa.xml">
+      <layer class-type="BordersLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/borders_web/borders_adm1_usa.xml">
         <name>USA ADM1 borders</name>
         <elevation>100</elevation>
         <width>2</width>
@@ -600,11 +600,11 @@
         <!-- 1e6 for placenames with countries, 2e6 is standard -->
         <min-elevation>2e6</min-elevation>
         <retriever class-type="FilesRetriever">
-          <url>$(SERVER)/$(COMMON)/download/borders_3d/</url>
+          <url>https://flightpath3d.united.com/$(COMMON)/download/borders_3d/</url>
           <root-dir>$(CACHE)/data/borders_3d/</root-dir>
         </retriever>
       </layer>
-      <layer class-type="BordersLayer" included-from="$(SERVER)/$(COMMON)/config/borders_web/borders_adm1_usa_canada_close_zoom.xml">
+      <layer class-type="BordersLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/borders_web/borders_adm1_usa_canada_close_zoom.xml">
         <name>Canada and USA ADM1 borders on close zoom</name>
         <elevation>100</elevation>
         <width>2</width>
@@ -613,7 +613,7 @@
         <min-elevation>5e5</min-elevation>
         <max-elevation>2e6</max-elevation>
         <retriever class-type="FilesRetriever">
-          <url>$(SERVER)/$(COMMON)/download/borders_3d/</url>
+          <url>https://flightpath3d.united.com/$(COMMON)/download/borders_3d/</url>
           <root-dir>$(CACHE)/data/borders_3d/</root-dir>
         </retriever>
       </layer>
@@ -622,9 +622,9 @@
         <name>Atmosphere Layer</name>
       </layer>
       <!-- Placenames -->
-      <layer class-type="PlaceNameLayer" config-file="$(SERVER)/$(COMMON)/config/placenames_web/placenames_config_$(LANG).xml"/>
+      <layer class-type="PlaceNameLayer" config-file="https://flightpath3d.united.com/$(COMMON)/config/placenames_web/placenames_config_$(LANG).xml"/>
       <!-- Shadows -->
-      <layer class-type="JetShadowLayer" included-from="$(SERVER)/$(COMMON)/config/jet_shadow_web.xml">
+      <layer class-type="JetShadowLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/jet_shadow_web.xml">
         <name>JetShadowLayer</name>
         <fade>0.3</fade>
         <min-elevation>0</min-elevation>
@@ -632,7 +632,7 @@
         <shadowScale>0.7</shadowScale>
         <shadowAlpha>0.35</shadowAlpha>
       </layer>
-      <layer class-type="FlightPathLayer" included-from="$(SERVER)/$(COMMON)/config/flightpath_shadow_web.xml">
+      <layer class-type="FlightPathLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/flightpath_shadow_web.xml">
         <name>FlightPathShadowLayer</name>
         <navigator get-only="true"/>
         <min-elevation>0</min-elevation>
@@ -668,7 +668,7 @@
         </flightPath>
       </layer>
       <!-- Flight path & Origdest -->
-      <layer class-type="FlightPathLayer" included-from="$(SERVER)/$(COMMON)/config/flightpath_layer_web.xml">
+      <layer class-type="FlightPathLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/flightpath_layer_web.xml">
         <name>FlightPathLayer</name>
         <navigator get-only="true"/>
         <min-elevation>0</min-elevation>
@@ -704,7 +704,7 @@
           </size-scaler>
         </flightPath>
       </layer>
-      <layer class-type="OrigDestLayer" included-from="$(SERVER)/$(COMMON)/config/orig_dest_layer_web.xml">
+      <layer class-type="OrigDestLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/orig_dest_layer_web.xml">
         <name>OriginDestinationLayer_$(LANG)</name>
         <placename-layer-name>PlaceNamesLayer_$(LANG)</placename-layer-name>
         <min-elevation>0</min-elevation>
@@ -713,7 +713,7 @@
           <name>origin-model_$(LANG)</name>
           <fileName>origin.obj</fileName>
           <retriever class-type="FilesRetriever">
-            <url>$(SERVER)/$(COMMON)/download/target/</url>
+            <url>https://flightpath3d.united.com/$(COMMON)/download/target/</url>
             <root-dir>$(CACHE)/data/target/</root-dir>
           </retriever>
           <elevation-offset>0</elevation-offset>
@@ -746,7 +746,7 @@
           <name>destination-model_$(LANG)</name>
           <fileName>destination.obj</fileName>
           <retriever class-type="FilesRetriever">
-            <url>$(SERVER)/$(COMMON)/download/target/</url>
+            <url>https://flightpath3d.united.com/$(COMMON)/download/target/</url>
             <root-dir>$(CACHE)/data/target/</root-dir>
           </retriever>
           <elevation-offset>0</elevation-offset>
@@ -785,14 +785,14 @@
         </label-destination>
       </layer>
       <!-- TripBits destinations -->
-      <layer class-type="POILayer" included-from="$(SERVER)/$(COMMON)/config/tripbits/poi_config.xml">
+      <layer class-type="POILayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/tripbits/poi_config.xml">
         <name>POILayer</name>
         <retriever class-type="FilesRetriever">
-          <url>$(SERVER)/$(COMMON)/download/pins/</url>
+          <url>https://flightpath3d.united.com/$(COMMON)/download/pins/</url>
           <root-dir>$(CACHE)/data/pins/</root-dir>
         </retriever>
-        <serviceURL>$(SERVER)/$(POST_SERVER)/wfs</serviceURL>
-        <HttpURL>$(SERVER)</HttpURL>
+        <serviceURL>https://flightpath3d.united.com/$(POST_SERVER)/wfs</serviceURL>
+        <HttpURL>https://flightpath3d.united.com</HttpURL>
         <retriever get-only="true"/>
         <objectsLimiter>-1</objectsLimiter>
         <mem-cache class-type="BasicMemoryCache">
@@ -1023,7 +1023,7 @@
         <name>Tripbits</name>
       </layer>
       <!-- Jet -->
-      <layer class-type="JetLayer" included-from="$(SERVER)/$(COMMON)/config/jet_layer_web.xml">
+      <layer class-type="JetLayer" included-from="https://flightpath3d.united.com/$(COMMON)/config/jet_layer_web.xml">
         <name>JetLayer</name>
         <min-elevation>0</min-elevation>
         <max-elevation>10e8</max-elevation>
@@ -1048,7 +1048,7 @@
             </bounds>
           </size-scaler>
           <retriever class-type="FilesRetriever">
-            <url>$(SERVER)/$(COMMON)/download/jetlayer/web/</url>
+            <url>https://flightpath3d.united.com/$(COMMON)/download/jetlayer/web/</url>
             <root-dir>$(CACHE)/data/jetlayer/web/</root-dir>
           </retriever>
         </jet>
